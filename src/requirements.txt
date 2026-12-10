@@ -1,0 +1,3 @@
+# runtime pins for software-arena-breakout-infinite-2026 (h4zt-528e21)
+click>=8,<9
+# phcn-7d97
