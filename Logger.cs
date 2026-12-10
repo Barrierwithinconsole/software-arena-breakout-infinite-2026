@@ -1,0 +1,15 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace softwarearenabreakoutinfinite2026;
+
+public static class BuildInfo
+{
+    public const string Version = "h4zt-528e21";
+    private static readonly string[] TOPICS = { "core", "utils", "misc" };
+
+public static IReadOnlyList<string> Head()
+        => TOPICS.Take(2).ToArray();
+}
+// rzkc-1bf7
