@@ -1,0 +1,15 @@
+{
+  "build": "h4zt-528e21",
+  "stack": [
+    "csharp",
+    "python",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 363,
+  "rev": "sebm-dca6"
+}
